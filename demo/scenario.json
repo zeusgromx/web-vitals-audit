@@ -1,0 +1,10 @@
+{
+  "baslik": "web-vitals-audit",
+  "adimlar": [
+    {"tur": "kart", "baslik": "web-vitals-audit", "satirlar": ["Find and fix Core Web Vitals problems in your code", "Claude Code skill · 14 static checks for LCP, CLS and INP · fix playbook"], "sure": 2.5},
+    {"tur": "komut", "goster": "node scan.mjs examples/slow-shop --short", "calistir": ["node", "plugins/web-vitals-audit/skills/web-vitals-audit/scripts/scan.mjs", "examples/slow-shop", "--short", "--color"], "bekle": 5},
+    {"tur": "kart", "baslik": "The skill fixes them", "satirlar": ["3.8 MB JPEG hero → 66 KB WebP with fetchpriority=high · width/height on every image", "defer scripts · chunked long task · passive listeners · font-display: swap · no @import", "(examples/fixed-shop)"], "sure": 3.5},
+    {"tur": "komut", "goster": "node scan.mjs examples/fixed-shop --short", "calistir": ["node", "plugins/web-vitals-audit/skills/web-vitals-audit/scripts/scan.mjs", "examples/fixed-shop", "--short", "--color"], "bekle": 3, "temizle": true},
+    {"tur": "kart", "baslik": "/plugin marketplace add zeusgromx/web-vitals-audit", "satirlar": ["then ask your agent: \"Why is my site slow? Fix the Core Web Vitals.\""], "sure": 3}
+  ]
+}

@@ -1,0 +1,11 @@
+@font-face {
+  font-family: "Brand";
+  src: local("Arial");
+  font-display: swap;
+}
+body { margin: 0; font-family: "Inter", "Brand", sans-serif; color: #1d1d1f; }
+header { padding: 24px; }
+.hero { width: 100%; height: auto; display: block; }
+main { padding: 24px; }
+/* Space for the promo bar is reserved up front, so inserting it does not shift the page. */
+#promo-slot { min-height: 54px; }

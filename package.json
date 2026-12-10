@@ -1,0 +1,11 @@
+{
+  "name": "web-vitals-audit-repo",
+  "private": true,
+  "type": "module",
+  "description": "Repo scripts. The skill and scanner live in plugins/web-vitals-audit.",
+  "scripts": {
+    "test": "node --test test/scan.test.mjs",
+    "scan": "node plugins/web-vitals-audit/skills/web-vitals-audit/scripts/scan.mjs"
+  },
+  "engines": { "node": ">=20" }
+}

@@ -1,0 +1,10 @@
+@import url("components.css");
+
+@font-face {
+  font-family: "Brand";
+  src: local("Arial");
+}
+body { margin: 0; font-family: "Inter", "Brand", sans-serif; color: #1d1d1f; }
+header { padding: 24px; }
+.hero { width: 100%; display: block; }
+main { padding: 24px; }

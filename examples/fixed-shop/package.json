@@ -1,0 +1,5 @@
+{
+  "name": "fixed-shop",
+  "private": true,
+  "dependencies": { "dayjs": "^1.11.13" }
+}

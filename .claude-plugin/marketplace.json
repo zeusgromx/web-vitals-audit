@@ -1,0 +1,12 @@
+{
+  "name": "web-vitals-audit",
+  "owner": { "name": "zeusgromx" },
+  "metadata": { "description": "Core Web Vitals audit and fixes for AI coding agents." },
+  "plugins": [
+    {
+      "name": "web-vitals-audit",
+      "source": "./plugins/web-vitals-audit",
+      "description": "Finds and fixes LCP, CLS and INP problems in your code: lazy heroes, unsized images, render-blocking scripts, fonts, long tasks."
+    }
+  ]
+}

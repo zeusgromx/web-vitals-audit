@@ -1,0 +1,10 @@
+{
+  "name": "web-vitals-audit",
+  "version": "0.1.0",
+  "description": "Core Web Vitals audit skill: 14 static checks for LCP, CLS and INP, a fix playbook and a before/after measurement workflow.",
+  "author": { "name": "zeusgromx" },
+  "homepage": "https://github.com/zeusgromx/web-vitals-audit",
+  "repository": "https://github.com/zeusgromx/web-vitals-audit",
+  "license": "MIT",
+  "keywords": ["core-web-vitals", "performance", "lcp", "cls", "inp", "lighthouse", "pagespeed", "skill"]
+}
