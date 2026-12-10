@@ -7,11 +7,29 @@ It finds the code patterns behind poor **LCP**, **CLS** and **INP** — lazy-loa
 media, render-blocking scripts, fonts without `font-display`, CSS `@import`, oversized images, non-passive
 listeners, long tasks — fixes them with your approval and re-measures.
 
-![web-vitals-audit demo: 24 findings on a slow shop, zero on the fixed version](assets/demo.gif)
+![web-vitals-audit demo: 24 findings on a slow shop, zero on the fixed version, Lighthouse 71 to 99](assets/demo.gif)
 
-<sub>Real scanner output on [`examples/slow-shop`](examples/slow-shop) (deliberately slow) and
+<sub>Real scanner and Lighthouse output on [`examples/slow-shop`](examples/slow-shop) (deliberately slow) and
 [`examples/fixed-shop`](examples/fixed-shop) (the same page with the fixes applied).
 Reproduce: `uv run --with pillow python demo/terminal-gif.py demo/scenario.json assets/demo.gif`</sub>
+
+## Measured results
+
+Same page, before and after the fixes the skill applies — Lighthouse 13.8.0, mobile with simulated throttling,
+median of 3 runs on a local server ([`demo/measure.mjs`](demo/measure.mjs), raw data in
+[`demo/lighthouse-results.json`](demo/lighthouse-results.json)):
+
+| Metric | slow-shop | fixed-shop |
+|---|---:|---:|
+| Performance score | 71 | **99** |
+| LCP | 29.8 s | **2.0 s** |
+| CLS | 0.063 | **0.005** |
+| FCP | 2.5 s | **1.6 s** |
+| Page weight | 7.4 MB | **235 KB** |
+
+Honest notes: TBT is 0 ms for both, because the slow shop's 400 ms blocking script runs before first paint, so
+it delays FCP rather than counting as blocking time; INP needs real interactions and is not measured here.
+Lab numbers on a demo page are an illustration, not a promise for your site.
 
 ## Install
 
