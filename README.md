@@ -33,6 +33,8 @@ Lab numbers on a demo page are an illustration, not a promise for your site.
 
 ## Install
 
+> 🧰 Part of **[audit-skills](https://github.com/zeusgromx/audit-skills)**: security, performance, accessibility and privacy audits in one marketplace: `/plugin marketplace add zeusgromx/audit-skills`
+
 ### Claude Code
 
 ```
